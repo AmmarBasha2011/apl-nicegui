@@ -1,0 +1,20 @@
+{
+  "name": "nicegui",
+  "package": "nicegui",
+  "version": "1.0.0",
+  "title": "مكتبة nicegui — واجهات ويب سهلة للغة APL",
+  "description": "واجهات ويب سهلة. كلمات عربية للغة APL تلف حزمة nicegui.",
+  "entry": "nicegui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nicegui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nicegui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nicegui"
+}
