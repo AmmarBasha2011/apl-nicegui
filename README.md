@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة nicegui للغة APL
 
 واجهات ويب سهلة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nicegui`.
